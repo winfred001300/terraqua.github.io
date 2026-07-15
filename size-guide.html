@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Use Terraqua sizing charts for hiking footwear, outdoor apparel, and swimming gear." />
+  <title>Terraqua Size Guide | Find Your Best Fit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./products.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="announcement-bar"><div class="announcement-inner"><span>Free delivery on orders over ₱3,500</span><span class="announcement-extra">30-day returns · Secure checkout · Local support</span></div></div>
+  <div class="nav-shell">
+    <a href="./index.html" class="brand" aria-label="Terraqua home"><svg viewBox="0 0 88 88" aria-hidden="true">
+  <defs><linearGradient id="terraquaGrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#2e5e3e"/><stop offset="100%" stop-color="#0077b6"/></linearGradient></defs>
+  <circle cx="44" cy="44" r="38" fill="none" stroke="url(#terraquaGrad)" stroke-width="6"/>
+  <path d="M23 52c7-1 12-7 15-15 4 8 9 14 17 15" fill="none" stroke="#2e5e3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 29c5 7 10 11 15 13 6-3 11-7 15-13" fill="none" stroke="#0077b6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><div><strong>Terraqua</strong><span>Outdoor essentials</span></div></a>
+    <nav class="main-nav" aria-label="Primary navigation"><a class="" href="./index.html">Home</a><a class="" href="./shop.html">Shop</a><a class="" href="./new-arrivals.html">New Arrivals</a><a class="active" href="./size-guide.html">Size Guide</a><a href="./index.html#about">About</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn mobile-menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open navigation" aria-expanded="false" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch to dark theme" title="Theme"></button>
+      <a class="account-btn" data-account-link href="./login.html" aria-label="Sign in or create an account">Account</a>
+      <button class="icon-btn wishlist-nav" type="button" onclick="scrollToWishlist()" aria-label="View saved products" title="Saved products"><span class="nav-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 00-.1-7.8z"/></svg></span><b id="wishlist-count">0</b></button>
+      <button class="cart-btn" type="button" onclick="openCart()" aria-label="Open shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 002 1.6h7.9a2 2 0 002-1.6L21 8H7"/><circle cx="10" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span>Cart</span><b id="cart-count">0</b></button>
+    </div>
+  </div>
+</header>
+<main id="main-content">
+  <section class="commerce-hero size-hero"><div class="container commerce-hero-grid"><div class="commerce-hero-copy"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span><strong>Size Guide</strong></nav><p class="eyebrow">Fit with confidence</p><h1>Find the right size before checkout.</h1><p class="lead">Measure once, compare with the chart, and choose your gear with confidence. Switch between centimeters and inches anytime.</p><div class="actions"><a class="btn btn-primary" href="#size-charts">Open size charts</a><a class="btn btn-secondary" href="./shop.html">Return to shop</a></div><div class="hero-benefits"><span>Footwear sizes</span><span>Apparel measurements</span><span>Swim fit guidance</span></div></div><div class="commerce-hero-media"><img src="./assets/gear-flatlay.jpg" alt="Outdoor apparel, hiking boots, backpack, and map for sizing reference" width="1519" height="1200" loading="eager" decoding="async" onerror="handleImageError(this)"><div class="floating-offer fit-note"><span>Fit tip</span><strong>Between sizes?</strong><p>Choose the larger size for hiking comfort.</p></div></div></div></section>
+  <section class="trust-strip" aria-label="Sizing benefits"><div class="container trust-grid"><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18L18 4l2 2L6 20z"/><path d="M13 7l2 2M10 10l2 2M7 13l2 2"/></svg></span><p><strong>Simple measurements</strong><small>Easy step-by-step guidance</small></p></div><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 16h14"/><path d="M8 5L5 8l3 3M16 13l3 3-3 3"/></svg></span><p><strong>CM and inches</strong><small>Switch units instantly</small></p></div><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4l4 3 4-3 4 3-2 4v10H6V11L4 7z"/><path d="M9 4a3 3 0 006 0"/></svg></span><p><strong>Activity-specific fit</strong><small>Footwear, apparel, and swim</small></p></div><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H5v-4"/><path d="M5 7c2-3 5-4 8-4 5 0 9 4 9 9s-4 9-9 9c-4 0-7-2-8-5"/></svg></span><p><strong>30-day returns</strong><small>Extra confidence after delivery</small></p></div></div></section>
+
+  <section class="commerce-section"><div class="container"><div class="section-heading"><div><p class="eyebrow">Before you measure</p><h2>Three quick fit rules.</h2></div></div><div class="fit-rules"><article><span>01</span><h3>Measure close to the body</h3><p>Keep the tape level and comfortably snug without pulling it tight.</p></article><article><span>02</span><h3>Wear the right layers</h3><p>Measure with the socks or base layers you plan to use with the product.</p></article><article><span>03</span><h3>Size up when between sizes</h3><p>Extra room is usually better for hiking footwear and layered outdoor clothing.</p></article></div></div></section>
+
+  <section class="commerce-section size-chart-section" id="size-charts"><div class="container"><div class="section-heading size-heading"><div><p class="eyebrow">Interactive charts</p><h2>Choose a product type.</h2></div><div class="unit-switch" aria-label="Measurement units"><button type="button" class="active" data-unit="cm">Centimeters</button><button type="button" data-unit="in">Inches</button></div></div><div class="size-tabs" role="tablist" aria-label="Size guide category"><button class="active" type="button" data-size-tab="footwear" role="tab" aria-selected="true">Footwear</button><button type="button" data-size-tab="apparel" role="tab" aria-selected="false">Apparel</button><button type="button" data-size-tab="swim" role="tab" aria-selected="false">Swimming</button></div>
+    <div class="size-panel active" data-size-panel="footwear"><div class="size-panel-intro"><div><h3>Hiking footwear</h3><p>Measure from your longest toe to the back of your heel while standing. Add 0.5–1 cm for hiking socks and downhill comfort.</p></div><span class="fit-badge">Regular fit</span></div><div class="table-wrap"><table class="size-table modern"><thead><tr><th>Terraqua size</th><th>EU</th><th>US Men</th><th>US Women</th><th>Foot length</th></tr></thead><tbody><tr><td>S</td><td>38–39</td><td>6–7</td><td>7.5–8.5</td><td><span class="measurement" data-cm="24.5">24.5 cm</span></td></tr><tr><td>M</td><td>40–41</td><td>7.5–8.5</td><td>9–10</td><td><span class="measurement" data-cm="26">26 cm</span></td></tr><tr><td>L</td><td>42–43</td><td>9–10</td><td>10.5–11.5</td><td><span class="measurement" data-cm="27.5">27.5 cm</span></td></tr><tr><td>XL</td><td>44–45</td><td>10.5–11.5</td><td>12–13</td><td><span class="measurement" data-cm="29">29 cm</span></td></tr></tbody></table></div></div>
+    <div class="size-panel" data-size-panel="apparel"><div class="size-panel-intro"><div><h3>Outdoor apparel</h3><p>Measure chest at the fullest point and waist at the natural bend. Allow extra room when you plan to layer underneath.</p></div><span class="fit-badge">Layer-friendly</span></div><div class="table-wrap"><table class="size-table modern"><thead><tr><th>Size</th><th>Chest</th><th>Waist</th><th>Hip</th><th>Sleeve</th></tr></thead><tbody><tr><td>S</td><td><span class="measurement" data-cm="88">88 cm</span></td><td><span class="measurement" data-cm="74">74 cm</span></td><td><span class="measurement" data-cm="92">92 cm</span></td><td><span class="measurement" data-cm="82">82 cm</span></td></tr><tr><td>M</td><td><span class="measurement" data-cm="96">96 cm</span></td><td><span class="measurement" data-cm="82">82 cm</span></td><td><span class="measurement" data-cm="100">100 cm</span></td><td><span class="measurement" data-cm="84">84 cm</span></td></tr><tr><td>L</td><td><span class="measurement" data-cm="104">104 cm</span></td><td><span class="measurement" data-cm="90">90 cm</span></td><td><span class="measurement" data-cm="108">108 cm</span></td><td><span class="measurement" data-cm="86">86 cm</span></td></tr><tr><td>XL</td><td><span class="measurement" data-cm="112">112 cm</span></td><td><span class="measurement" data-cm="98">98 cm</span></td><td><span class="measurement" data-cm="116">116 cm</span></td><td><span class="measurement" data-cm="88">88 cm</span></td></tr></tbody></table></div></div>
+    <div class="size-panel" data-size-panel="swim"><div class="size-panel-intro"><div><h3>Swimming suits and wetsuits</h3><p>For performance swimming, choose a close fit without restricting shoulder movement. Wetsuits should feel snug when dry.</p></div><span class="fit-badge">Performance fit</span></div><div class="table-wrap"><table class="size-table modern"><thead><tr><th>Size</th><th>Chest</th><th>Waist</th><th>Hip</th><th>Height</th></tr></thead><tbody><tr><td>S</td><td><span class="measurement" data-cm="84">84 cm</span></td><td><span class="measurement" data-cm="70">70 cm</span></td><td><span class="measurement" data-cm="88">88 cm</span></td><td><span class="measurement" data-cm="165">165 cm</span></td></tr><tr><td>M</td><td><span class="measurement" data-cm="92">92 cm</span></td><td><span class="measurement" data-cm="78">78 cm</span></td><td><span class="measurement" data-cm="96">96 cm</span></td><td><span class="measurement" data-cm="172">172 cm</span></td></tr><tr><td>L</td><td><span class="measurement" data-cm="100">100 cm</span></td><td><span class="measurement" data-cm="86">86 cm</span></td><td><span class="measurement" data-cm="104">104 cm</span></td><td><span class="measurement" data-cm="179">179 cm</span></td></tr><tr><td>XL</td><td><span class="measurement" data-cm="108">108 cm</span></td><td><span class="measurement" data-cm="94">94 cm</span></td><td><span class="measurement" data-cm="112">112 cm</span></td><td><span class="measurement" data-cm="186">186 cm</span></td></tr></tbody></table></div></div>
+  </div></section>
+
+  <section class="commerce-section"><div class="container measure-grid"><div class="measure-card"><img src="./assets/gear-flatlay.jpg" alt="Hiking boots and apparel arranged with adventure gear" width="1519" height="1200" loading="lazy" decoding="async" onerror="handleImageError(this)"><div><p class="eyebrow">Footwear check</p><h3>Measure both feet.</h3><p>Use the larger measurement, then add room for the socks you wear on the trail.</p></div></div><div class="measure-card"><img src="./assets/swim-gear.jpg" alt="Swimming goggles and towel used for a swim fit guide" width="1600" height="1067" loading="lazy" decoding="async" onerror="handleImageError(this)"><div><p class="eyebrow">Swim fit</p><h3>Snug, not restrictive.</h3><p>Performance gear should stay close to the body while allowing full shoulder movement.</p></div></div></div></section>
+
+  <section class="commerce-section contact-panel"><div class="container contact-grid"><div><p class="eyebrow">Still unsure?</p><h2>Send us your measurements.</h2><p>Our support team can help compare your measurements with the closest Terraqua size.</p></div><div class="contact-actions"><a class="btn btn-primary" href="mailto:support@terraqua.shop?subject=Size%20help">Ask for size help</a><p><strong>support@terraqua.shop</strong><span>Typical reply within one business day</span></p></div></div></section>
+
+  <section class="newsletter-section"><div class="container newsletter-card"><div><p class="eyebrow">Adventure updates</p><h2>Get gear tips and special offers.</h2><p>Join the Terraqua community and receive new-product updates.</p></div><form onsubmit="event.preventDefault();showToast('Thanks for subscribing!');this.reset();"><input type="email" placeholder="Your email address" aria-label="Email address" required><button class="btn btn-primary" type="submit">Subscribe</button></form></div></section>
+</main>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-header"><div><p class="eyebrow">Your bag</p><h2>Shopping cart</h2></div><button type="button" class="close-btn" onclick="closeCart()" aria-label="Close cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="shipping-progress"><span id="shippingMessage">Add items to unlock free delivery.</span><div><i id="shippingBar"></i></div></div>
+    <div class="cart-total-row"><span>Subtotal</span><strong>₱<span id="cart-total">0</span></strong></div>
+    <small>Shipping and taxes are calculated at checkout.</small>
+    <button class="btn btn-primary checkout-btn" type="button" onclick="showToast('Checkout demo opened.')">Proceed to Checkout</button>
+    <button class="text-btn" type="button" onclick="closeCart()">Continue shopping</button>
+  </div>
+</aside>
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="closeAllOverlays()"></div>
+<div class="quick-view" id="quickView" role="dialog" aria-modal="true" aria-labelledby="quickViewTitle" aria-hidden="true"><button class="quick-close" type="button" onclick="closeQuickView()" aria-label="Close quick view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="quickViewContent"></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong class="footer-brand">Terraqua</strong><p>Outdoor gear for land and water adventures.</p></div>
+    <div><h3>Shop</h3><a href="./shop.html">All products</a><a href="./new-arrivals.html">New arrivals</a><a href="./size-guide.html">Size guide</a></div>
+    <div><h3>Help</h3><a href="./index.html#faq">FAQs</a><a href="./index.html#contact">Contact us</a><a href="#">Shipping & returns</a></div>
+    <div><h3>Connect</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Terraqua</span><span>Outdoor equipment for land and water</span></div>
+</footer>
+</body></html>

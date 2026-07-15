@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Create a Terraqua account to save products, speed up checkout, and track orders." />
+  <title>Terraqua | Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./products.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="announcement-bar"><div class="announcement-inner"><span>Free delivery on orders over ₱3,500</span><span class="announcement-extra">30-day returns · Secure checkout · Local support</span></div></div>
+  <div class="nav-shell">
+    <a href="./index.html" class="brand" aria-label="Terraqua home"><svg viewBox="0 0 88 88" aria-hidden="true">
+  <defs><linearGradient id="terraquaGrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#2e5e3e"/><stop offset="100%" stop-color="#0077b6"/></linearGradient></defs>
+  <circle cx="44" cy="44" r="38" fill="none" stroke="url(#terraquaGrad)" stroke-width="6"/>
+  <path d="M23 52c7-1 12-7 15-15 4 8 9 14 17 15" fill="none" stroke="#2e5e3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 29c5 7 10 11 15 13 6-3 11-7 15-13" fill="none" stroke="#0077b6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><div><strong>Terraqua</strong><span>Outdoor essentials</span></div></a>
+    <nav class="main-nav" aria-label="Primary navigation"><a href="./index.html">Home</a><a href="./shop.html">Shop</a><a href="./new-arrivals.html">New Arrivals</a><a href="./size-guide.html">Size Guide</a><a href="./index.html#about">About</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn mobile-menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open navigation" aria-expanded="false" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch to dark theme" title="Theme"></button>
+      <a class="account-btn" data-account-link href="./login.html" aria-label="Sign in or create an account">Account</a>
+    </div>
+  </div>
+</header>
+<main id="main-content" class="auth-shell">
+  <div class="container auth-grid">
+    <section class="auth-panel">
+      <div>
+        <p class="eyebrow">Join Terraqua</p>
+        <h1 data-auth-title>Create your account</h1>
+        <p class="lead" data-auth-hint>Get faster checkout, saved favorites, and order updates in one place.</p>
+      </div>
+      <div class="auth-badges">
+        <div class="auth-badge"><strong>Personalized shopping</strong><small>Save products, revisit them later, and keep your cart close.</small></div>
+        <div class="auth-badge"><strong>Exclusive offers</strong><small>Receive gear drops and member-only promos by email.</small></div>
+        <div class="auth-badge"><strong>Trusted support</strong><small>Reach the Terraqua team whenever you need help.</small></div>
+      </div>
+    </section>
+    <section class="auth-card">
+      <header>
+        <p class="eyebrow">Create account</p>
+        <h2>Start your Terraqua journey</h2>
+        <p class="lead">Set up your profile in a few quick steps.</p>
+      </header>
+      <form class="auth-form" data-auth-form="signup">
+        <div class="field-row">
+          <div class="field">
+            <label for="first-name">First name</label>
+            <input id="first-name" name="firstName" type="text" autocomplete="given-name" placeholder="First name" required>
+          </div>
+          <div class="field">
+            <label for="last-name">Last name</label>
+            <input id="last-name" name="lastName" type="text" autocomplete="family-name" placeholder="Last name" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="signup-password">Password</label>
+            <div class="password-wrap">
+              <input id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required>
+              <button class="password-toggle" type="button" data-password-toggle="signup-password">Show</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="confirm-password">Confirm password</label>
+            <div class="password-wrap">
+              <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Repeat password" required>
+              <button class="password-toggle" type="button" data-password-toggle="confirm-password">Show</button>
+            </div>
+          </div>
+        </div>
+        <div class="auth-options">
+          <label><input type="checkbox" name="newsletter" checked> Email me product updates</label>
+          <span>By creating an account, you agree to Terraqua’s terms.</span>
+        </div>
+        <button class="btn btn-primary" type="submit">Create account</button>
+        <p class="auth-note">Your details are saved locally for this demo so the site can show a signed-in experience.</p>
+      </form>
+      <div class="auth-switch">
+        <span>Already have an account?</span>
+        <a href="./login.html">Sign in</a>
+      </div>
+    </section>
+  </div>
+</main>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-header"><div><p class="eyebrow">Your bag</p><h2>Shopping cart</h2></div><button type="button" class="close-btn" onclick="closeCart()" aria-label="Close cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="shipping-progress"><span id="shippingMessage">Add items to unlock free delivery.</span><div><i id="shippingBar"></i></div></div>
+    <div class="cart-total-row"><span>Subtotal</span><strong>₱<span id="cart-total">0</span></strong></div>
+    <small>Shipping and taxes are calculated at checkout.</small>
+    <button class="btn btn-primary checkout-btn" type="button" onclick="showToast('Checkout demo opened.')">Proceed to Checkout</button>
+    <button class="text-btn" type="button" onclick="closeCart()">Continue shopping</button>
+  </div>
+</aside>
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="closeAllOverlays()"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong class="footer-brand">Terraqua</strong><p>Outdoor gear for land and water adventures.</p></div>
+    <div><h3>Shop</h3><a href="./shop.html">All products</a><a href="./new-arrivals.html">New arrivals</a><a href="./size-guide.html">Size guide</a></div>
+    <div><h3>Help</h3><a href="./index.html#faq">FAQs</a><a href="./index.html#contact">Contact us</a><a href="#">Shipping & returns</a></div>
+    <div><h3>Connect</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Terraqua</span><span>Outdoor equipment for land and water</span></div>
+</footer>
+</body>
+</html>

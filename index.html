@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop camping, hiking, and swimming essentials at Terraqua." />
+  <title>Terraqua | Outdoor Gear for Land and Water</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./products.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="announcement-bar"><div class="announcement-inner"><span>Free delivery on orders over ₱3,500</span><span class="announcement-extra">30-day returns · Secure checkout · Local support</span></div></div>
+  <div class="nav-shell">
+    <a href="./index.html" class="brand" aria-label="Terraqua home"><svg viewBox="0 0 88 88" aria-hidden="true">
+  <defs><linearGradient id="terraquaGrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#2e5e3e"/><stop offset="100%" stop-color="#0077b6"/></linearGradient></defs>
+  <circle cx="44" cy="44" r="38" fill="none" stroke="url(#terraquaGrad)" stroke-width="6"/>
+  <path d="M23 52c7-1 12-7 15-15 4 8 9 14 17 15" fill="none" stroke="#2e5e3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 29c5 7 10 11 15 13 6-3 11-7 15-13" fill="none" stroke="#0077b6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><div><strong>Terraqua</strong><span>Outdoor essentials</span></div></a>
+    <nav class="main-nav" aria-label="Primary navigation"><a class="active" href="./index.html">Home</a><a class="" href="./shop.html">Shop</a><a class="" href="./new-arrivals.html">New Arrivals</a><a class="" href="./size-guide.html">Size Guide</a><a href="./index.html#about">About</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn mobile-menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open navigation" aria-expanded="false" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch to dark theme" title="Theme"></button>
+      <a class="account-btn" data-account-link href="./login.html" aria-label="Sign in or create an account">Account</a>
+      <button class="icon-btn wishlist-nav" type="button" onclick="scrollToWishlist()" aria-label="View saved products" title="Saved products"><span class="nav-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 00-.1-7.8z"/></svg></span><b id="wishlist-count">0</b></button>
+      <button class="cart-btn" type="button" onclick="openCart()" aria-label="Open shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 002 1.6h7.9a2 2 0 002-1.6L21 8H7"/><circle cx="10" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span>Cart</span><b id="cart-count">0</b></button>
+    </div>
+  </div>
+</header>
+<main id="main-content">
+  <section class="commerce-hero home-hero">
+    <div class="container commerce-hero-grid">
+      <div class="commerce-hero-copy">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><strong>Home</strong></nav>
+        <p class="eyebrow">Built for the next trail</p>
+        <h1>Explore farther with gear that keeps up.</h1>
+        <p class="lead">Reliable outdoor essentials for camping weekends, mountain trails, and days in the water.</p>
+        <div class="actions"><a class="btn btn-primary" href="./shop.html">Shop all gear</a><a class="btn btn-secondary" href="./new-arrivals.html">See new arrivals</a></div>
+        <div class="hero-stats"><div><strong>42+</strong><span>Outdoor products</span></div><div><strong>3</strong><span>Adventure categories</span></div><div><strong>30 days</strong><span>Easy returns</span></div></div>
+      </div>
+      <div class="commerce-hero-media">
+        <img src="./assets/gear-flatlay.jpg" alt="Hiking backpack, boots, map, camera, and outdoor essentials arranged for an adventure" width="1519" height="1200" loading="eager" decoding="async" onerror="handleImageError(this)">
+        <div class="floating-offer"><span>Starter bundle</span><strong>Save up to 18%</strong><a href="./shop.html">Shop the edit</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="trust-strip" aria-label="Store benefits"><div class="container trust-grid"><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><p><strong>Fast delivery</strong><small>Across the Philippines</small></p></div><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H5v-4"/><path d="M5 7c2-3 5-4 8-4 5 0 9 4 9 9s-4 9-9 9c-4 0-7-2-8-5"/></svg></span><p><strong>30-day returns</strong><small>Easy and stress-free</small></p></div><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8.4-8 9-4.6-.6-8-4-8-9V6z"/><path d="M9 12l2 2 4-5"/></svg></span><p><strong>Secure checkout</strong><small>Your details are protected</small></p></div><div><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-2a8 8 0 0116 0v2"/><path d="M4 13h3v6H5a2 2 0 01-2-2v-2a2 2 0 012-2z"/><path d="M20 13h-3v6h2a2 2 0 002-2v-2a2 2 0 00-2-2z"/><path d="M17 19c-1 2-3 2-5 2"/></svg></span><p><strong>Local support</strong><small>Help when you need it</small></p></div></div></section>
+
+  <section class="commerce-section">
+    <div class="container">
+      <div class="section-heading"><div><p class="eyebrow">Shop by activity</p><h2>Find gear for your kind of adventure.</h2></div><a class="section-link" href="./shop.html">View all products</a></div>
+      <div class="category-showcase">
+        <a class="category-card" href="./shop.html"><img src="./assets/camp-mountain.jpg" alt="Camping chairs overlooking a mountain landscape" width="800" height="1200" loading="lazy" decoding="async" onerror="handleImageError(this)"><span class="category-overlay"><small>14 products</small><strong>Camping</strong><em>Shop now</em></span></a>
+        <a class="category-card" href="./shop.html"><img src="./assets/hiker-mountain.jpg" alt="Hiker with a backpack in the mountains" width="798" height="1200" loading="lazy" decoding="async" onerror="handleImageError(this)"><span class="category-overlay"><small>14 products</small><strong>Hiking</strong><em>Shop now</em></span></a>
+        <a class="category-card" href="./shop.html"><img src="./assets/open-water.jpg" alt="Open-water swimmer beneath clear blue water" width="1600" height="1200" loading="lazy" decoding="async" onerror="handleImageError(this)"><span class="category-overlay"><small>14 products</small><strong>Swimming</strong><em>Shop now</em></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="commerce-section featured-section">
+    <div class="container"><div class="section-heading"><div><p class="eyebrow">Customer favorites</p><h2>Popular gear for every adventure.</h2></div><a class="section-link" href="./shop.html">Shop the full collection</a></div><div id="featured-products" class="product-grid"></div></div>
+  </section>
+
+  <section class="commerce-section story-section" id="about">
+    <div class="container story-grid">
+      <div class="story-media"><img src="./assets/camp-mountain.jpg" alt="Outdoor camp setup in a mountain landscape" width="800" height="1200" loading="lazy" decoding="async" onerror="handleImageError(this)"><span>Adventure-tested selections</span></div>
+      <div class="story-copy"><p class="eyebrow">Why Terraqua</p><h2>Simple choices. Dependable gear. More time outdoors.</h2><p>We bring camping, hiking, and swimming essentials into one easy-to-shop collection. Every product is presented with clear pricing, ratings, stock information, and quick-view details.</p><ul class="check-list"><li>Gear for beginners and experienced explorers</li><li>Helpful size and fit guidance before checkout</li><li>Easy cart, wishlist, and product-preview tools</li></ul><a class="btn btn-primary" href="./shop.html">Explore the collection</a></div>
+    </div>
+  </section>
+
+  <section class="commerce-section faq-commerce" id="faq"><div class="container faq-commerce-grid"><div><p class="eyebrow">Frequently asked</p><h2>Everything you need before checkout.</h2><p class="lead">Quick answers about products, delivery, returns, and sizing.</p></div><div class="faq-list compact"><details class="faq-item"><summary>How do I choose the correct size?</summary><p>Use the Size Guide for footwear, apparel, and swimming gear measurements. Choose the larger size when you fall between two sizes.</p></details><details class="faq-item"><summary>Do product cards have quick view?</summary><p>Yes. Hover over a product and choose Quick view to see price, rating, stock, and purchase controls.</p></details><details class="faq-item"><summary>How does free delivery work?</summary><p>The cart progress bar shows how close your order is to the ₱3,500 free-delivery threshold.</p></details></div></div></section>
+
+  <section class="commerce-section contact-panel" id="contact"><div class="container contact-grid"><div><p class="eyebrow">Need assistance?</p><h2>Talk to the Terraqua team.</h2><p>Questions about sizing, products, or your order? Our local support team is ready to help.</p></div><div class="contact-actions"><a class="btn btn-primary" href="mailto:support@terraqua.shop">Email support</a><p><strong>support@terraqua.shop</strong><span>+63 912 345 6789</span></p></div></div></section>
+
+  <section class="newsletter-section"><div class="container newsletter-card"><div><p class="eyebrow">Adventure updates</p><h2>Get gear tips and special offers.</h2><p>Join the Terraqua community and receive new-product updates.</p></div><form onsubmit="event.preventDefault();showToast('Thanks for subscribing!');this.reset();"><input type="email" placeholder="Your email address" aria-label="Email address" required><button class="btn btn-primary" type="submit">Subscribe</button></form></div></section>
+</main>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-header"><div><p class="eyebrow">Your bag</p><h2>Shopping cart</h2></div><button type="button" class="close-btn" onclick="closeCart()" aria-label="Close cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="shipping-progress"><span id="shippingMessage">Add items to unlock free delivery.</span><div><i id="shippingBar"></i></div></div>
+    <div class="cart-total-row"><span>Subtotal</span><strong>₱<span id="cart-total">0</span></strong></div>
+    <small>Shipping and taxes are calculated at checkout.</small>
+    <button class="btn btn-primary checkout-btn" type="button" onclick="showToast('Checkout demo opened.')">Proceed to Checkout</button>
+    <button class="text-btn" type="button" onclick="closeCart()">Continue shopping</button>
+  </div>
+</aside>
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="closeAllOverlays()"></div>
+<div class="quick-view" id="quickView" role="dialog" aria-modal="true" aria-labelledby="quickViewTitle" aria-hidden="true"><button class="quick-close" type="button" onclick="closeQuickView()" aria-label="Close quick view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="quickViewContent"></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong class="footer-brand">Terraqua</strong><p>Outdoor gear for land and water adventures.</p></div>
+    <div><h3>Shop</h3><a href="./shop.html">All products</a><a href="./new-arrivals.html">New arrivals</a><a href="./size-guide.html">Size guide</a></div>
+    <div><h3>Help</h3><a href="./index.html#faq">FAQs</a><a href="./index.html#contact">Contact us</a><a href="#">Shipping & returns</a></div>
+    <div><h3>Connect</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Terraqua</span><span>Outdoor equipment for land and water</span></div>
+</footer>
+</body></html>
